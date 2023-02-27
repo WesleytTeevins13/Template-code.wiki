@@ -1,0 +1,14 @@
+Since I started my coding journey about a year ago it's as if a whole new world opened up in front of me.
+I don't mind saying I'm still in the early stages still. I know HTML really well now. When I first 
+did the free online learning platform for CSS, I thought I nailed it without a problem. How wrong was I,
+when I decided to try and build my first webpage, just for fun of course? well i realized very quickly 
+I needed to go back and really pay attention. At this moment I am studying JavaScript, and honestly I
+started it a few months back. I got just past 50% completion, but had to stop and take a break because
+i was barely finishing the challenges they gave me and i was utterly confused. I recently came back to 
+JavaScript in partivular and the break helped tremendously. i feel like i understand it better now.
+
+   I will keep updating as i learn new things and if anyone has any question feel free to reach out.
+    
+   Wesley.
+
+ 
